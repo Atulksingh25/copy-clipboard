@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clipboard Copy</title>
+<style>
+  body { text-align: center; font-family: sans-serif; padding: 30px; }
+  input { padding: 8px; width: 250px; }
+</style>
+</head>
+<body>
+  <h2>📋 Copy to Clipboard</h2>
+  <input type="text" id="text" value="Copy this text!">
+  <button onclick="copyText()">Copy</button>
+
+  <script>
+    function copyText() {
+      const text = document.getElementById("text");
+      text.select();
+      document.execCommand("copy");
+      alert("Text copied!");
+    }
+  </script>
+</body>
+</html>
